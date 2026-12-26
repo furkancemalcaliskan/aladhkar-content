@@ -1,0 +1,4 @@
+Al-Adhkar content pipeline source code is distributed under GPL-3.0. See LICENSE.
+
+All supplied religious content is from IslamHouse editions of Hisn al-Muslim by Sa'd ibn Ali ibn Wahf al-Qahtani. Edition-specific source identifiers, credits, and rights metadata are included in each package. The pipeline license does not license the contents of these editions. IslamHouse use policy:
+https://islamhouse-api.github.io/multilingual-quran-hadith-islamic-content-database-api-hub/
